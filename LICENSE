@@ -1,0 +1,20 @@
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 2.1, February 1999
+
+This repository contains modified open source components used in Lectora Online.
+Each component maintains its original LGPL v2.1 license terms.
+
+The modifications made to these components are also provided under LGPL v2.1.
+
+For the complete LGPL v2.1 license text, see the LICENSE.txt files in each 
+component's subdirectory:
+- ckeditor-4.8-modified/LICENSE.txt
+- dhtmlgoodies-1.6-modified/LICENSE.txt
+
+Copyright Notice:
+- Original CKEditor: Copyright (c) 2003-2017, CKSource - Frederico Knabben
+- Original DHTML Goodies: Copyright (c) DHTML Goodies / Alf Magne Kalleland
+- Modifications: Copyright (c) 2025 ELB Learning
+
+All modifications are provided under the same LGPL v2.1 license as the 
+original components to ensure license compatibility.
