@@ -7,6 +7,22 @@
 
  Copyright CodeCogs 2006-2013
  Written by Will Bateman.
+
+ MODIFIED BY LECTORA ONLINE
+ This file has been modified from the original CodeCogs Equation Editor plugin.
+ Modifications include host URL changes, language integration with Lectora Online's
+ localization system, and integration with Lectora Online's UI framework.
+ 
+ Key modifications:
+ - Changed host from 'trivantis.codecogs.com' to 'latex.codecogs.com' (LO-8446)
+ - Integrated with theLang.getLocale() for dynamic language selection
+ - Customized for Lectora Online's CKEditor configuration
+ 
+ Original source: http://www.codecogs.com/latex/integration/ckeditor_v4/
+ License: Compatible with CKEditor's LGPL v2.1 license
+ Modified: Multiple dates - see git history for detailed change log
+ 
+ This modified version maintains compatibility with the original plugin's license terms.
 */
 CKEDITOR.plugins.add( 'eqneditor', {
 	availableLangs:{en:1,de:1,es:1,fr:1,"pt-br":1,sv:1,"zh-cn":1},

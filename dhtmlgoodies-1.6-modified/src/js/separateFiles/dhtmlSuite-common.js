@@ -22,6 +22,24 @@ if(!window.DHTMLSuite)var DHTMLSuite = new Object();
 	www.dhtmlgoodies.com<br>
 	Alf Magne Kalleland<br>
 
+	MODIFIED BY LECTORA ONLINE
+	This file has been modified from the original DHTML Goodies 1.6 distribution.
+	Modifications include event handling improvements, memory leak fixes,
+	and integration enhancements for Lectora Online's requirements.
+	
+	Key modifications:
+	- Changed window.onunload to window.addEventListener('pagehide', ...) (LO-8435)
+	- Enhanced event handler management for better memory cleanup
+	- Added support for Lectora Online's event handling patterns
+	- Improved browser compatibility and performance optimizations
+	
+	Original source: http://www.dhtmlgoodies.com/
+	License: LGPL v2.1 (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+	Modified: Multiple dates - see git history for detailed change log
+	
+	This modified version is distributed under the same LGPL v2.1 license
+	as the original DHTML Goodies software.
+
 ************************************************************************************************************/
 
 

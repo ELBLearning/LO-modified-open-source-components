@@ -9,6 +9,25 @@
 	www.dhtmlgoodies.com
 	Alf Magne Kalleland
 
+	MODIFIED BY LECTORA ONLINE
+	This file has been modified from the original DHTML Goodies 1.6 distribution.
+	Modifications include custom styling, color scheme adjustments,
+	and visual enhancements for Lectora Online's UI design.
+	
+	Key modifications:
+	- Custom color schemes and styling for Lectora Online branding
+	- Enhanced visual appearance of pane splitters and controls
+	- Improved responsive design elements
+	- Custom border and background styling
+	- Modified button and control appearances
+	
+	Original source: http://www.dhtmlgoodies.com/
+	License: LGPL v2.1 (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+	Modified: Multiple dates - see git history for detailed change log
+	
+	This modified version is distributed under the same LGPL v2.1 license
+	as the original DHTML Goodies software.
+
 ************************************************************************************************************/
 
 /* Set the <html> and <body> element to full size and overflow to hidden

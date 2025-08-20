@@ -11,6 +11,24 @@ if(!window.DHTMLSuite)var DHTMLSuite = new Object();
 *
 * 	Update log:
 *
+*	MODIFIED BY LECTORA ONLINE
+*	This file has been modified from the original DHTML Goodies 1.6 distribution.
+*	Modifications include enhanced pane management, overflow handling,
+*	and integration improvements for Lectora Online's UI framework.
+*	
+*	Key modifications:
+*	- Added overflow visible support for specific pane configurations
+*	- Enhanced jQuery integration for CSS manipulation
+*	- Improved pane positioning and sizing algorithms
+*	- Added support for Lectora Online's specific UI requirements
+*	
+*	Original source: http://www.dhtmlgoodies.com/
+*	License: LGPL v2.1 (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+*	Modified: Multiple dates - see git history for detailed change log
+*	
+*	This modified version is distributed under the same LGPL v2.1 license
+*	as the original DHTML Goodies software.
+*
 ************************************************************************************************************/
 
 

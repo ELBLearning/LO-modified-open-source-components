@@ -1,6 +1,18 @@
 /**
  * @license Copyright (c) 2003-2016, CKSource - Frederico Knabben. All rights reserved.
  * For licensing, see LICENSE.md or http://ckeditor.com/license
+ * 
+ * MODIFIED BY LECTORA ONLINE
+ * This file has been modified from the original CKEditor 4.8 distribution.
+ * Modifications include custom toolbar configuration, plugin integration,
+ * language settings, and UI customizations for Lectora Online.
+ * 
+ * Original source: https://ckeditor.com/
+ * License: LGPL v2.1 (https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html)
+ * Modified: Multiple dates - see git history for detailed change log
+ * 
+ * This modified version is distributed under the same LGPL v2.1 license
+ * as the original CKEditor software.
  */
 
 CKEDITOR.editorConfig = function( config ) {
